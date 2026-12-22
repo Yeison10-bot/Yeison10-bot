@@ -1,6 +1,6 @@
 # Hola, soy Yeison Rojas
 
-Desarrollador full stack y estudiante de Ingeniería de Sistemas en la Universidad de la Amazonia (Florencia, Caquetá, Colombia). Construyo aplicaciones web de punta a punta, con interfaz, API y base de datos, y busco un cargo remoto.
+Desarrollador full stack y estudiante de Ingeniería de Sistemas en la Universidad de la Amazonia (Colombia). Construyo aplicaciones web de punta a punta, con interfaz, API y base de datos, y busco un cargo remoto.
 
 > **English:** Full stack developer and Systems Engineering student at Universidad de la Amazonia, Colombia. I build web apps end to end and I am looking for a remote role.
 
